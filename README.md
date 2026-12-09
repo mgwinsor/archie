@@ -34,6 +34,21 @@ For more information read the official [setup guide](https://gohugo.io/installat
 If you encounter any issues with Google Analytics, update Hugo to v0.125.0 or
 later and make sure your using the latest version of the theme.
 
+## Local preview
+
+With [Hugo](https://gohugo.io/installation/) installed, run this from the theme checkout:
+
+```sh
+./scripts/preview.sh
+```
+
+Open [http://localhost:1313](http://localhost:1313). The script serves the bundled
+`exampleSite` with the theme from your checkout and reloads the browser when you
+edit theme files or sample content. Press `Ctrl+C` to stop it.
+
+Extra arguments go to `hugo server`, so you can use `./scripts/preview.sh --port 1314`
+if you already have a server running.
+
 ## Writing Posts
 Create a new `.md` file in the *content/posts* folder
 ```yml

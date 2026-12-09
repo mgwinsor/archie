@@ -1,0 +1,17 @@
+{{ define "main" }}
+<h1 class="page-title">Series</h1>
+
+<p>Collections of related technical posts.</p>
+
+<ul class="posts">
+  {{ range .Data.Terms.ByCount }}
+  <li class="post">
+    <a href="{{ .Page.RelPermalink }}"> {{ .Page.Title }} </a>
+    <span class="meta">{{ .Count }} posts</span>
+    {{ with .Page.Description }}
+    <p>{{ . }}</p>
+    {{ end }}
+  </li>
+  {{ end }}
+</ul>
+{{ end }}

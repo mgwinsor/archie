@@ -1,0 +1,15 @@
+.footer-social,
+.footer-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-separator {
+  align-self: stretch;
+  border-inline-start: 2px solid var(--color-border);
+}
+
+:root:has(#dark-mode-toggle[data-theme="dark"]) .footer-separator {
+  border-inline-start-color: var(--color-border-dark);
+}

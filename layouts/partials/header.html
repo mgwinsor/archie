@@ -124,6 +124,8 @@
 		</script>
 	{{- end -}}
 
+	{{ $footerStyle := resources.Get "css/footer.css" | fingerprint }}
+	<link rel="stylesheet" type="text/css" href="{{ $footerStyle.Permalink }}">
 	<!-- Custom CSS style get applied last -->
 	{{- if isset .Site.Params "customcss" }}
 		{{ range .Site.Params.customCSS }}

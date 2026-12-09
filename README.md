@@ -1,7 +1,10 @@
 # Archie - Hugo theme
+
+> **This repository is a fork of [athul/archie](https://github.com/athul/archie), the original Archie Hugo theme.**
+
 Archie is a minimal and clean theme for hugo with a markdown-ish UI.
 
-Forked from [Ezhil Theme](https://github.com/vividvilla/ezhil)
+The original Archie theme was forked from the [Ezhil Theme](https://github.com/vividvilla/ezhil).
 
 ## Demo
 

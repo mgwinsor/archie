@@ -27,6 +27,7 @@
   --color-background-draft-dark: #0066ff;
   
   /* Spacing and sizing */
+  --page-margin: 8px;
   --content-max-width: 800px;
   --content-padding: 1ch;
   --border-radius: 5px;
@@ -56,7 +57,7 @@ html {
 }
 
 body {
-  margin: 8px;
+  margin: var(--page-margin);
   background-color: var(--color-background, #ffffff);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -254,20 +255,26 @@ pre code {
 
 /* Layout containers */
 .content {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 2 * var(--page-margin));
+  min-height: calc(100dvh - 2 * var(--page-margin));
   /* Fallback for older browsers */
-  margin-bottom: 4em;
   margin-left: auto;
   margin-right: auto;
   max-width: var(--content-max-width, 800px);
   padding-left: var(--content-padding, 1ch);
   padding-right: var(--content-padding, 1ch);
   /* Modern logical properties */
-  margin-block-end: 4em;
   margin-inline: auto;
   max-inline-size: var(--content-max-width, 800px);
   padding-inline: var(--content-padding, 1ch);
   word-wrap: break-word;
   overflow-wrap: break-word;
+}
+
+.content > .page-body {
+  flex-grow: 1;
 }
 
 /* Header */

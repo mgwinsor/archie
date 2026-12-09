@@ -6,10 +6,29 @@
 }
 
 .footer-separator {
-  align-self: stretch;
+  block-size: 1em;
   border-inline-start: 2px solid var(--color-border);
 }
 
 :root:has(#dark-mode-toggle[data-theme="dark"]) .footer-separator {
   border-inline-start-color: var(--color-border-dark);
+}
+
+.footer-info {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 37.4em) {
+  .footer-social {
+    flex-basis: 100%;
+  }
+
+  .footer-info {
+    flex-wrap: wrap;
+  }
+
+  .footer-social > .footer-separator:last-child,
+  .footer-info > .footer-separator {
+    display: none;
+  }
 }

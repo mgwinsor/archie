@@ -4,6 +4,16 @@ body {
   background-color: var(--color-background-dark, #202124);
 }
 
+@media screen {
+  .diagram-light {
+    display: none;
+  }
+
+  .diagram-dark {
+    display: inline;
+  }
+}
+
 ::-moz-selection {
   background: var(--color-primary-dark, #50fa7b);
   color: #000000;

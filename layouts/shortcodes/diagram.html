@@ -1,0 +1,15 @@
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" -}}
+{{- $light := .Page.Resources.Get (printf "%s-light.svg" $src) -}}
+{{- $dark := .Page.Resources.Get (printf "%s-dark.svg" $src) -}}
+{{- if and $light $dark -}}
+<figure>
+  <img class="diagram-light" src="{{ $light.RelPermalink }}" alt="{{ $alt }}">
+  <img class="diagram-dark" src="{{ $dark.RelPermalink }}" alt="{{ $alt }}" hidden>
+  {{- with .Get "caption" }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>
+{{- else -}}
+  {{- errorf "diagram: expected %q and %q in the page bundle at %s" (printf "%s-light.svg" $src) (printf "%s-dark.svg" $src) .Position -}}
+{{- end -}}

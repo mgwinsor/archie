@@ -16,6 +16,8 @@
         <section class="body">
           {{ .Content }}
         </section>
+        {{ $postImages := resources.Get "js/post-images.js" | fingerprint }}
+        <script defer src="{{ $postImages.RelPermalink }}"></script>
         <div class="post-tags">
           {{ if ne .Type "page" }}
           {{ if gt .Params.tags 0 }}

@@ -210,6 +210,25 @@ figure img {
   }
 }
 
+.post-content .body img {
+  border: 0;
+}
+
+.post-content .body figure:has(img) {
+  display: block;
+  padding: 0;
+  text-align: center;
+}
+
+.post-content .body .standalone-image {
+  text-align: center;
+}
+
+.post-content .body > img {
+  display: block;
+  margin-inline: auto;
+}
+
 figure h4 {
   font-size: 1rem;
   margin: 0;

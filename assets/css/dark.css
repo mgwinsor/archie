@@ -116,10 +116,6 @@ footer {
   border-color: var(--color-border-dark, #0066ff);
 }
 
-.highlight {
-  background-color: var(--color-background-pre-dark, #272822);
-}
-
 .soc:hover,
 .soc:focus {
   color: #000000;
